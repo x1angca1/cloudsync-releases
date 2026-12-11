@@ -1,9 +1,9 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.4",
-  "file": "win/OneDreSync-win-x64-1.0.4.zip",
-  "sha256": "ce0bb056b66fa356fb2d5ba05a2eec65fa9f34ad5bfc4113aa03410937686af2",
-  "releaseUrl": "https://github.com/x1angca1/cloudsync/releases/tag/win-v1.0.4",
-  "changelog": "ci: jpackage 前用 find 兜底定位主 jar，避免 set -e 中止",
-  "publishedAt": "2026-12-11 15:54 UTC"
+  "versionCode": 6,
+  "versionName": "1.0.6",
+  "file": "win/OneDreSync-win-x64-1.0.6.zip",
+  "sha256": "9dffae8701c511f19d991b9e0ab7fcb3387eafcb9eaff4f54a222102b85ad7a9",
+  "releaseUrl": "https://github.com/x1angca1/cloudsync/releases/tag/win-v1.0.6",
+  "changelog": "desktop: 托盘菜单改用 Swing JPopupMenu 修复中文显示为方框；CI 打包加 jdk.localedata、发布加重试",
+  "publishedAt": "2026-12-11 16:33 UTC"
 }
