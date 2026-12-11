@@ -1,10 +1,10 @@
 {
-  "versionCode": 43,
-  "versionName": "1.0.43",
-  "apk": "apk/CloudSync-1.0.43.apk",
-  "sha256": "fc6e338c292dac4c6a3993de578414e75f1816c7276e7e73644d2d64b3edcc61",
+  "versionCode": 44,
+  "versionName": "1.0.44",
+  "apk": "apk/CloudSync-1.0.44.apk",
+  "sha256": "452f52dec4d298637530e5d79bc6b0f4431d808bc9a15b31684ee7b24100390e",
   "sha256Cert": "e22e0e31743af6ee58439a1cce99d30af52855b2823a4aa21443f08f8bd2bbd4",
-  "releaseUrl": "https://github.com/x1angca1/cloudsync/releases/tag/v1.0.43",
-  "changelog": "Windows 桌面版：复用同步引擎内核 + 托盘常驻 + 即时同步 + 游戏模式 + GitHub 哈希校验更新",
-  "publishedAt": "2026-12-11 15:42 UTC"
+  "releaseUrl": "https://github.com/x1angca1/cloudsync/releases/tag/v1.0.44",
+  "changelog": "desktop: 应用 application 插件以提供 installDist 任务",
+  "publishedAt": "2026-12-11 15:44 UTC"
 }
