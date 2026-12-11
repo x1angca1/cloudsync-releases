@@ -1,9 +1,9 @@
 {
-  "versionCode": 10,
-  "versionName": "1.0.10",
-  "file": "win/OneDreSync-win-x64-1.0.10.zip",
-  "sha256": "c517b36f57a445a4a20cf1afc292681ec7f3ba8df7225a09aa918f63e468bab2",
-  "releaseUrl": "https://github.com/x1angca1/cloudsync/releases/tag/win-v1.0.10",
-  "changelog": "性能：Graph 分页 $top 200→999，首次全量扫描约快 5 倍；桌面版消除界面卡顿",
-  "publishedAt": "2026-12-11 17:23 UTC"
+  "versionCode": 11,
+  "versionName": "1.0.11",
+  "file": "win/OneDreSync-win-x64-1.0.11.zip",
+  "sha256": "e26bc5a46038bb501a63abdb0bd5ab98d14574010b991acf43fed07603afb379",
+  "releaseUrl": "https://github.com/x1angca1/cloudsync/releases/tag/win-v1.0.11",
+  "changelog": "desktop: 启动时目录监视器改为后台注册，消除启动卡顿",
+  "publishedAt": "2026-12-11 17:31 UTC"
 }
