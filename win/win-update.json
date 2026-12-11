@@ -1,9 +1,9 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.6",
-  "file": "win/OneDreSync-win-x64-1.0.6.zip",
-  "sha256": "9dffae8701c511f19d991b9e0ab7fcb3387eafcb9eaff4f54a222102b85ad7a9",
-  "releaseUrl": "https://github.com/x1angca1/cloudsync/releases/tag/win-v1.0.6",
-  "changelog": "desktop: 托盘菜单改用 Swing JPopupMenu 修复中文显示为方框；CI 打包加 jdk.localedata、发布加重试",
-  "publishedAt": "2026-12-11 16:33 UTC"
+  "versionCode": 7,
+  "versionName": "1.0.7",
+  "file": "win/OneDreSync-win-x64-1.0.7.zip",
+  "sha256": "7b3bd29c6a05c4936ff36d10dda1e93c41473c3f3ff8d98f4a71c409ec9d9205",
+  "releaseUrl": "https://github.com/x1angca1/cloudsync/releases/tag/win-v1.0.7",
+  "changelog": "ci: 去掉 --add-modules，它会把非模块化应用的运行时裁到只剩 java.base",
+  "publishedAt": "2026-12-11 16:45 UTC"
 }
