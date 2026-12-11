@@ -1,10 +1,10 @@
 {
-  "versionCode": 46,
-  "versionName": "1.0.46",
-  "apk": "apk/CloudSync-1.0.46.apk",
-  "sha256": "5245bfa6e69edf11cc1b5bc6a3f9611b6eb036d1684dd71b2f5b5f9223e6fdd6",
+  "versionCode": 47,
+  "versionName": "1.0.47",
+  "apk": "apk/CloudSync-1.0.47.apk",
+  "sha256": "6e41657c1960900585a45bb483b7a56b0fbd848125f37cf3c90a55175585edaf",
   "sha256Cert": "e22e0e31743af6ee58439a1cce99d30af52855b2823a4aa21443f08f8bd2bbd4",
-  "releaseUrl": "https://github.com/x1angca1/cloudsync/releases/tag/v1.0.46",
-  "changelog": "ci: jpackage 前用 find 兜底定位主 jar，避免 set -e 中止",
-  "publishedAt": "2026-12-11 15:53 UTC"
+  "releaseUrl": "https://github.com/x1angca1/cloudsync/releases/tag/v1.0.47",
+  "changelog": "desktop: 登录改为浏览器流程优先（cloudsync:// 协议回调），设备码作为备选",
+  "publishedAt": "2026-12-11 16:26 UTC"
 }
