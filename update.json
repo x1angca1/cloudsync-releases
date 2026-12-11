@@ -1,10 +1,10 @@
 {
-  "versionCode": 48,
-  "versionName": "1.0.48",
-  "apk": "apk/CloudSync-1.0.48.apk",
-  "sha256": "7fdac692c48ca342b294b16243377f9e1f477f66c63945f6d716cf06db4218c1",
+  "versionCode": 49,
+  "versionName": "1.0.49",
+  "apk": "apk/CloudSync-1.0.49.apk",
+  "sha256": "0566672cf8bad4c0be95be1233fcdc495683005e5132f56c1fd6eaed4f7e60df",
   "sha256Cert": "e22e0e31743af6ee58439a1cce99d30af52855b2823a4aa21443f08f8bd2bbd4",
-  "releaseUrl": "https://github.com/x1angca1/cloudsync/releases/tag/v1.0.48",
-  "changelog": "desktop: 托盘菜单改用 Swing JPopupMenu 修复中文显示为方框；CI 打包加 jdk.localedata、发布加重试",
-  "publishedAt": "2026-12-11 16:33 UTC"
+  "releaseUrl": "https://github.com/x1angca1/cloudsync/releases/tag/v1.0.49",
+  "changelog": "ci: 去掉 --add-modules，它会把非模块化应用的运行时裁到只剩 java.base",
+  "publishedAt": "2026-12-11 16:45 UTC"
 }
