@@ -1,9 +1,9 @@
 {
-  "versionCode": 12,
-  "versionName": "1.0.12",
-  "file": "win/OneDreSync-win-x64-1.0.12.zip",
-  "sha256": "e1877e45c65651cd1828b34a5b3abba08ac85dd21a089221b908f5e53fc473a7",
-  "releaseUrl": "https://github.com/x1angca1/cloudsync/releases/tag/win-v1.0.12",
-  "changelog": "性能：无变更快速通道 + 云端缓存换紧凑行格式（参考官方 OneDrive 增量模型）",
-  "publishedAt": "2026-12-11 17:39 UTC"
+  "versionCode": 13,
+  "versionName": "1.0.13",
+  "file": "win/OneDreSync-win-x64-1.0.13.zip",
+  "sha256": "9791f4034daef6f3d297bbc31ce90cf2fc65847b07f783118d96f835c693612c",
+  "releaseUrl": "https://github.com/x1angca1/cloudsync/releases/tag/win-v1.0.13",
+  "changelog": "性能：目录 mtime 剪枝本地扫描 + USN 变更日志深度监视（实验性，管理员）",
+  "publishedAt": "2026-12-11 17:50 UTC"
 }
