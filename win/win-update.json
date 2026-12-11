@@ -1,9 +1,9 @@
 {
-  "versionCode": 11,
-  "versionName": "1.0.11",
-  "file": "win/OneDreSync-win-x64-1.0.11.zip",
-  "sha256": "e26bc5a46038bb501a63abdb0bd5ab98d14574010b991acf43fed07603afb379",
-  "releaseUrl": "https://github.com/x1angca1/cloudsync/releases/tag/win-v1.0.11",
-  "changelog": "desktop: 启动时目录监视器改为后台注册，消除启动卡顿",
-  "publishedAt": "2026-12-11 17:31 UTC"
+  "versionCode": 12,
+  "versionName": "1.0.12",
+  "file": "win/OneDreSync-win-x64-1.0.12.zip",
+  "sha256": "e1877e45c65651cd1828b34a5b3abba08ac85dd21a089221b908f5e53fc473a7",
+  "releaseUrl": "https://github.com/x1angca1/cloudsync/releases/tag/win-v1.0.12",
+  "changelog": "性能：无变更快速通道 + 云端缓存换紧凑行格式（参考官方 OneDrive 增量模型）",
+  "publishedAt": "2026-12-11 17:39 UTC"
 }
