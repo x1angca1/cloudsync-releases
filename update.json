@@ -1,10 +1,10 @@
 {
-  "versionCode": 50,
-  "versionName": "1.0.50",
-  "apk": "apk/CloudSync-1.0.50.apk",
-  "sha256": "132427df249f37d7c797e6b4e70c637d9a22fd915813ffb6bfa8f611adc07c35",
+  "versionCode": 51,
+  "versionName": "1.0.51",
+  "apk": "apk/CloudSync-1.0.51.apk",
+  "sha256": "df73522b85f4fbd8f27350b4fcb1c5cdc025234331a8039568f08c02ff373e5f",
   "sha256Cert": "e22e0e31743af6ee58439a1cce99d30af52855b2823a4aa21443f08f8bd2bbd4",
-  "releaseUrl": "https://github.com/x1angca1/cloudsync/releases/tag/v1.0.50",
-  "changelog": "desktop: 浏览器登录回调三重加固",
-  "publishedAt": "2026-12-11 16:54 UTC"
+  "releaseUrl": "https://github.com/x1angca1/cloudsync/releases/tag/v1.0.51",
+  "changelog": "desktop: 设备码遇 AADSTS70002 时弹出 Azure 门户开启公共客户端流的中文指引",
+  "publishedAt": "2026-12-11 17:14 UTC"
 }
