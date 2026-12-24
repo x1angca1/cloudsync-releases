@@ -1,10 +1,10 @@
 {
-  "versionCode": 62,
-  "versionName": "1.0.62",
-  "apk": "apk/CloudSync-1.0.62.apk",
-  "sha256": "023ea6331f165672a91d9f314842f87ad4087fffc5d67c51a696f3ffd97f4e5e",
+  "versionCode": 63,
+  "versionName": "1.0.63",
+  "apk": "apk/CloudSync-1.0.63.apk",
+  "sha256": "03d114129022cabaa9c896dc117c2f8ce2b4919cb05ff5120808106612ab2cc6",
   "sha256Cert": "e22e0e31743af6ee58439a1cce99d30af52855b2823a4aa21443f08f8bd2bbd4",
-  "releaseUrl": "https://github.com/x1angca1/cloudsync/releases/tag/v1.0.62",
-  "changelog": "修复 OpenMultipleDocuments 启动器类型（String[] 而非 Intent）",
-  "publishedAt": "2026-12-24 17:26 UTC"
+  "releaseUrl": "https://github.com/x1angca1/cloudsync/releases/tag/v1.0.63",
+  "changelog": "修复安卓上传闪退 + 双端 UI 重做（侧边栏/概览/搜索）",
+  "publishedAt": "2026-12-24 18:05 UTC"
 }
