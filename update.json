@@ -1,10 +1,10 @@
 {
-  "versionCode": 63,
-  "versionName": "1.0.63",
-  "apk": "apk/CloudSync-1.0.63.apk",
-  "sha256": "03d114129022cabaa9c896dc117c2f8ce2b4919cb05ff5120808106612ab2cc6",
+  "versionCode": 64,
+  "versionName": "1.0.64",
+  "apk": "apk/CloudSync-1.0.64.apk",
+  "sha256": "495996de7b7d0e6c79995d7b65cea1c95ce76c079d36558a50b458797859fcfd",
   "sha256Cert": "e22e0e31743af6ee58439a1cce99d30af52855b2823a4aa21443f08f8bd2bbd4",
-  "releaseUrl": "https://github.com/x1angca1/cloudsync/releases/tag/v1.0.63",
-  "changelog": "修复安卓上传闪退 + 双端 UI 重做（侧边栏/概览/搜索）",
-  "publishedAt": "2026-12-24 18:05 UTC"
+  "releaseUrl": "https://github.com/x1angca1/cloudsync/releases/tag/v1.0.64",
+  "changelog": "修复网盘页任意操作闪退：标签改 add/show/hide 不再销毁 Fragment（线程池失效是根因），后台任务自愈入口，各标签补 onHiddenChanged 刷新",
+  "publishedAt": "2026-12-24 18:23 UTC"
 }
