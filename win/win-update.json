@@ -1,9 +1,9 @@
 {
-  "versionCode": 18,
-  "versionName": "1.0.18",
-  "file": "win/OneDreSync-win-x64-1.0.18.zip",
-  "sha256": "8a4ccfa30a8481116614e0ff1a41665dccf7adccd0572b188a849c5b0d9c87c6",
-  "releaseUrl": "https://github.com/x1angca1/cloudsync/releases/tag/win-v1.0.18",
-  "changelog": "双端新增网盘浏览管理：上传/下载/PC拖拽上传 + UI 现代化",
-  "publishedAt": "2026-12-24 17:13 UTC"
+  "versionCode": 19,
+  "versionName": "1.0.19",
+  "file": "win/OneDreSync-win-x64-1.0.19.zip",
+  "sha256": "57a0d864141f5daab8f06cf33175fc43c51fe1afbe77ba770ea1deb0d909e7c4",
+  "releaseUrl": "https://github.com/x1angca1/cloudsync/releases/tag/win-v1.0.19",
+  "changelog": "修复安卓上传闪退 + 双端 UI 重做（侧边栏/概览/搜索）",
+  "publishedAt": "2026-12-24 18:04 UTC"
 }
