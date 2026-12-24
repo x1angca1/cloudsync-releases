@@ -1,9 +1,9 @@
 {
-  "versionCode": 14,
-  "versionName": "1.0.14",
-  "file": "win/OneDreSync-win-x64-1.0.14.zip",
-  "sha256": "5c12f3712d4b1a006d9bbf019e0092fb4fbedb5fdc74385014b37da75ce15fee",
-  "releaseUrl": "https://github.com/x1angca1/cloudsync/releases/tag/win-v1.0.14",
-  "changelog": "修复：云端选择器高亮文件夹后确认却存成根目录",
-  "publishedAt": "2026-12-16 12:15 UTC"
+  "versionCode": 17,
+  "versionName": "1.0.17",
+  "file": "win/OneDreSync-win-x64-1.0.17.zip",
+  "sha256": "91f66ca0fef597954dea5b28e534aa7488146c6231121c7a7c1098316ed60ffe",
+  "releaseUrl": "https://github.com/x1angca1/cloudsync/releases/tag/win-v1.0.17",
+  "changelog": "CI：artifact 上传改为非致命（配额重算最长 12h，不阻塞 releases 发布）",
+  "publishedAt": "2026-12-24 09:45 UTC"
 }
