@@ -1,10 +1,10 @@
 {
-  "versionCode": 53,
-  "versionName": "1.0.53",
-  "apk": "apk/CloudSync-1.0.53.apk",
-  "sha256": "9afd46fb9450bcacd1b5b537039c7a2cdbd07286750116139a5f075ad6c46219",
+  "versionCode": 59,
+  "versionName": "1.0.59",
+  "apk": "apk/CloudSync-1.0.59.apk",
+  "sha256": "1481a7e5e2beccc570ef40cdb243130e386a2729edac933d4b3d4e31f899f040",
   "sha256Cert": "e22e0e31743af6ee58439a1cce99d30af52855b2823a4aa21443f08f8bd2bbd4",
-  "releaseUrl": "https://github.com/x1angca1/cloudsync/releases/tag/v1.0.53",
-  "changelog": "desktop: 启动时目录监视器改为后台注册，消除启动卡顿",
-  "publishedAt": "2026-12-11 17:31 UTC"
+  "releaseUrl": "https://github.com/x1angca1/cloudsync/releases/tag/v1.0.59",
+  "changelog": "CI：artifact 上传改为非致命（配额重算最长 12h，不阻塞 releases 发布）",
+  "publishedAt": "2026-12-24 09:44 UTC"
 }
