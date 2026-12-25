@@ -1,10 +1,10 @@
 {
-  "versionCode": 64,
-  "versionName": "1.0.64",
-  "apk": "apk/CloudSync-1.0.64.apk",
-  "sha256": "495996de7b7d0e6c79995d7b65cea1c95ce76c079d36558a50b458797859fcfd",
+  "versionCode": 65,
+  "versionName": "1.0.65",
+  "apk": "apk/CloudSync-1.0.65.apk",
+  "sha256": "b205cfded063333c59321f838b65c805afa885417a56539864d9a4f396640261",
   "sha256Cert": "e22e0e31743af6ee58439a1cce99d30af52855b2823a4aa21443f08f8bd2bbd4",
-  "releaseUrl": "https://github.com/x1angca1/cloudsync/releases/tag/v1.0.64",
-  "changelog": "修复网盘页任意操作闪退：标签改 add/show/hide 不再销毁 Fragment（线程池失效是根因），后台任务自愈入口，各标签补 onHiddenChanged 刷新",
-  "publishedAt": "2026-12-24 18:23 UTC"
+  "releaseUrl": "https://github.com/x1angca1/cloudsync/releases/tag/v1.0.65",
+  "changelog": "同步引擎：内建忽略 Office 临时文件，上传中文件消失改为跳过",
+  "publishedAt": "2026-12-25 08:48 UTC"
 }
